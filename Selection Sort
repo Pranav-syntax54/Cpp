@@ -1,0 +1,25 @@
+#include<iostream>
+using namespace std;
+int main(){
+	int arr[6]={13,46,24,52,20,9};
+	int n=6,temp,i,j;
+	for(i=0;i<=n-2;i++){
+		int min=i;
+		for(j=i;j<=n-1;j++){
+			if(arr[j]<arr[min]){
+				min=j;
+			}
+			
+		}
+		temp=arr[min];
+		arr[min]=arr[i];
+		arr[i]=temp;
+	}
+	cout<<"Sorted array:";
+	for(i=0;i<=n;i++){
+		cout<<arr[i]<<" ";
+	}
+
+	
+	return 0;
+}
